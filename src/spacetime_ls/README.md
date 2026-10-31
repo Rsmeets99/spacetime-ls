@@ -67,40 +67,41 @@ settings, normalization, NumPy/SciPy versions and a source fingerprint.
 
 `errors.py` integrates the full state difference with the original material weights:
 
-$$
+```math
 E_M^2=\int_Q(U_h-U)^TM(U_h-U),\qquad
 e_X^2=E_M^2+\eta_{\mathrm{vol}}^2+\eta_{\mathrm{init}}^2,
-$$
-$$
-e_{X_G}^2=e_X^2+\eta_A^2=E_M^2+\eta^2.
-$$
+```
 
-These identities hold for the true solution. Thus $e_X\le e_{X_G}$ and
-$\eta\le e_{X_G}$; $\eta/e_X$ can exceed one. CSV columns `E_M`, `e_X`,
+```math
+e_{X_G}^2=e_X^2+\eta_A^2=E_M^2+\eta^2.
+```
+
+These identities hold for the true solution. Thus $`e_X\le e_{X_G}`$ and
+$`\eta\le e_{X_G}`$; $`\eta/e_X`$ can exceed one. CSV columns `E_M`, `e_X`,
 `e_X_G`, `eta_over_e_X`, `eta_over_e_X_G` and `e_X_G_over_e_X` report the norms
 and explicitly oriented ratios. An undefined zero-denominator ratio is `nan`.
 
-For the heated channel, $E_M$ uses the independent numerical reference, and the
+For the heated channel, $`E_M`$ uses the independent numerical reference, and the
 graph errors are estimates obtained from the identities above. They are **not**
-direct graph norms of $U_h-U_{\mathrm{ref}}$. The reference check differentiates
+direct graph norms of $`U_h-U_{\mathrm{ref}}`$. The reference check differentiates
 the actual interpolating polynomials and integrates their first-order PDE residual
 and the absorbing residual against the original, unprojected datum. It also
 repeats that integration at higher quadrature order.
 
 With zero initial reference state, conservative boundary traces and
-$M_t-N-N^*\le0$, the energy inequality gives the conservative allowance
+$`M_t-N-N^*\le0`$, the energy inequality gives the conservative allowance
 
-$$
+```math
 \delta_M^2=(e-1)\left(T^2\eta_{\mathrm{ref,vol}}^2+
 \tfrac{T}{2}\eta_{\mathrm{ref},A}^2\right)
-\quad\text{for }\|U-U_{\mathrm{ref}}\|_{L^2_M(Q)}^2.
-$$
+\quad\text{for }\lVert U-U_{\mathrm{ref}}\rVert_{L^2_M(Q)}^2.
+```
 
-Indeed, $E'\le E/T+T\|Lw\|_{M^{-1}}^2+\|\beta w\|_G^2/2$ for
-$w=U-U_{\mathrm{ref}}$ and $E(0)=0$; integrate Gronwall over $(0,T)$.
-`reference_state_bound` records $\delta_M$ plus the state-interpolation allowance
+Indeed, $`E'\le E/T+T\lVert Lw\rVert_{M^{-1}}^2+\lVert \beta w\rVert_G^2/2`$ for
+$`w=U-U_{\mathrm{ref}}`$ and $`E(0)=0`$; integrate Gronwall over $`(0,T)`$.
+`reference_state_bound` records $`\delta_M`$ plus the state-interpolation allowance
 described below. The two `*_reference_uncertainty` columns vary the recorded
-$E_M$ by this combined allowance
+$`E_M`$ by this combined allowance
 in the graph-error formulas. These are numerically integrated reference allowances,
 not interval-certified bounds; they exclude FE quadrature and algebraic error.
 Analytic verification examples have zero reference allowance.
@@ -111,7 +112,7 @@ within each material rectangle, sampled from all reference modes with maximum
 spacing 0.0125 in space and time. This avoids repeated modal sums at every FE
 quadrature point. Independent Gauss integration at two resolutions measures its
 weighted L2 discrepancy; twice the larger discrepancy is added to the reference
-allowance. The default table discrepancy is about $9.8\times10^{-6}$. These
+allowance. The default table discrepancy is about $`9.8\times10^{-6}`$. These
 numerical allowances are not interval-certified bounds.
 
 NumPy/SciPy integrate bounded batches using the configured number of threads;
@@ -141,7 +142,7 @@ journal is always saved.
 The combined CSV includes both studies' error and effectivity columns; only the
 estimator is plotted. Export copies saved diagnostics without recomputing errors.
 The README displays `results/convergence.svg` linked to the PDF.
-The dotted comparison line is labelled $N^{-1/3}$.
+The dotted comparison line is labelled $`N^{-1/3}`$.
 It supports either or both studies and warns about unreached targets. Metadata
 is combined separately. `animation.py` is invoked by `export --gif`: it replays
 the final adaptive checkpoint, or uniform if adaptive is absent, and writes

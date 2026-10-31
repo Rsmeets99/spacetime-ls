@@ -25,23 +25,23 @@ conditions and verification examples.
 The convergence preview links to the PDF. The animation shows the computed
 temperature beside its difference from an independently computed numerical reference.
 
-**Results** ([CSV](results/convergence.csv)). Log–log fits of $\eta$ against free DoFs give slopes **−0.333**
+**Results** ([CSV](results/convergence.csv)). Log–log fits of $`\eta`$ against free DoFs give slopes **−0.333**
 (last three uniform levels) and **−0.347** (last eight adaptive levels), close
-to the $N^{-1/3}$ comparison rate. The final adaptive interval flattens to
+to the $`N^{-1/3}`$ comparison rate. The final adaptive interval flattens to
 **−0.249**, so these data do not establish a better adaptive asymptotic rate.
-At 2.883M free DoFs, adaptive reaches $\eta=0.02455$, about **40% smaller** than
+At 2.883M free DoFs, adaptive reaches $`\eta=0.02455`$, about **40% smaller** than
 uniform's 0.04114 at the same size (log–log interpolation).
 
-**Graph errors.** Runs record $E_M=\|U_h-U\|_{L^2_M(Q)}$ for temperature and
-both flux components, $e_X$, $e_{X_G}$, and the ratios $\eta/e_X$,
-$\eta/e_{X_G}$ and $e_{X_G}/e_X$. For the true solution,
-$e_X^2=E_M^2+\eta^2-\eta_A^2$ and $e_{X_G}^2=E_M^2+\eta^2$.
+**Graph errors.** Runs record $`E_M=\lVert U_h-U\rVert_{L^2_M(Q)}`$ for temperature and
+both flux components, $`e_X`$, $`e_{X_G}`$, and the ratios $`\eta/e_X`$,
+$`\eta/e_{X_G}`$ and $`e_{X_G}/e_X`$. For the true solution,
+$`e_X^2=E_M^2+\eta^2-\eta_A^2`$ and $`e_{X_G}^2=E_M^2+\eta^2`$.
 The heated channel uses a validated numerical reference with a recorded
 reference-error allowance; see the [definitions](src/spacetime_ls/README.md#graph-errors).
 State-error quadrature uses a validated, cached interpolant and parallel batches;
 its interpolation allowance is included in the reported reference uncertainty.
-At the final levels, $\eta/e_X$ is **1.00217 uniform** and **1.00076 adaptive**;
-$\eta/e_{X_G}$ is **0.999627** and **0.999877**, respectively.
+At the final levels, $`\eta/e_X`$ is **1.00217 uniform** and **1.00076 adaptive**;
+$`\eta/e_{X_G}`$ is **0.999627** and **0.999877**, respectively.
 
 The recorded runs, including graph-error diagnostics, took **233 s uniform**
 (5 levels) and **965 s adaptive** (36 levels) on the machine documented in
@@ -68,7 +68,7 @@ ceiling; this is the expected stopping condition.
 Export plots completed levels, including studies that stopped below their target.
 The plot uses free DoFs; its SVG provides the README preview. Error diagnostics
 are computed during each run and copied from the study's `history.csv` into
-`convergence.csv` by export; the plot continues to show only $\eta$.
+`convergence.csv` by export; the plot continues to show only $`\eta`$.
 
 ```sh
 python -m spacetime_ls export --gif

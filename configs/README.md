@@ -3,70 +3,70 @@
 The paper *Space-time least squares for evolution equations with mixed and
 absorbing boundary conditions*, by Robin Smeets, treats evolution problems with
 time-dependent coefficients, spatial material interfaces and inhomogeneous
-boundary data. The experiments use $\Omega=(0,1)^2$, $Q=(0,T)\times\Omega$ and
-$U=(v,\sigma_x,\sigma_y)$ in the first-order formulation
+boundary data. The experiments use $`\Omega=(0,1)^2`$, $`Q=(0,T)\times\Omega`$ and
+$`U=(v,\sigma_x,\sigma_y)`$ in the first-order formulation
 
-$$
+```math
 LU=M\partial_tU+KU+NU=f,\qquad U(0)=U_0,\qquad \beta U=g_A\ \text{on }\Sigma_A.
-$$
+```
 
-Here $M$ is the positive coefficient weight, $N$ is the zeroth-order operator,
+Here $`M`$ is the positive coefficient weight, $`N`$ is the zeroth-order operator,
 and all examples use
 
-$$
-KU=\begin{pmatrix}-\operatorname{div}\sigma\\-\nabla v\end{pmatrix},\qquad
+```math
+KU=\begin{pmatrix}-\nabla\cdot\sigma\\-\nabla v\end{pmatrix},\qquad
 \beta U=\sigma_x+\alpha v,\qquad \Sigma_A=(0,T)\times\{x=1\}.
-$$
+```
 
-The homogeneous conservative conditions are $v=0$ at $x=0$ and $\sigma_y=0$
-at $y=0,1$. Only these constrain the trial space. Initial and absorbing data
+The homogeneous conservative conditions are $`v=0`$ at $`x=0`$ and $`\sigma_y=0`$
+at $`y=0,1`$. Only these constrain the trial space. Initial and absorbing data
 are imposed weakly through
 
-$$
+```math
 \eta^2=2J(U_h)=
 \int_Q(LU_h-f)^TM^{-1}(LU_h-f)
 +\int_\Omega(U_h(0)-U_0)^TM(0)(U_h(0)-U_0)
-+\int_{\Sigma_A}\frac{|\beta U_h-g_A|^2}{\alpha}.
-$$
++\int_{\Sigma_A}\frac{\lvert\beta U_h-g_A\rvert^2}{\alpha}.
+```
 
 The discretization uses globally continuous vector P1 fields on conforming,
 interface-fitted space-time tetrahedra. Standard Dörfler marking captures 25%
-of the **total squared** cell indicators. The time term is $MU_t$; $M_t$ is
-not added to $N$.
+of the **total squared** cell indicators. The time term is $`MU_t`$; $`M_t`$ is
+not added to $`N`$.
 
 ## `paper.toml` — reservoir-heated Cattaneo channel
 
-The physical variables are temperature $\theta$ and heat flux $\mathbf j$, stored
-as $v=\theta$ and $\sigma=-\mathbf j$. Choose $T=2$, $\tau=0.08$, $\alpha=4$,
-$f=0$, $U_0=0$, the common $K$ above, and
+The physical variables are temperature $`\theta`$ and heat flux $`\mathbf j`$, stored
+as $`v=\theta`$ and $`\sigma=-\mathbf j`$. Choose $`T=2`$, $`\tau=0.08`$, $`\alpha=4`$,
+$`f=0`$, $`U_0=0`$, the common $`K`$ above, and
 
-$$
-M=\operatorname{diag}\!\left(1,\frac{\tau}{\kappa_{xx}},\frac{\tau}{\kappa_{yy}}\right),\qquad
-N=\operatorname{diag}\!\left(0,\frac{1}{\kappa_{xx}},\frac{1}{\kappa_{yy}}\right).
-$$
+```math
+M=\mathrm{diag}\left(1,\frac{\tau}{\kappa_{xx}},\frac{\tau}{\kappa_{yy}}\right),\qquad
+N=\mathrm{diag}\left(0,\frac{1}{\kappa_{xx}},\frac{1}{\kappa_{yy}}\right).
+```
 
 The resulting Cattaneo system is
 
-$$
-\theta_t+\operatorname{div}\mathbf j=0,\qquad
+```math
+\theta_t+\nabla\cdot\mathbf j=0,\qquad
 \tau\mathbf j_t+\mathbf j=-\kappa\nabla\theta,\qquad
-\kappa=(1+0.15t)\operatorname{diag}(k_x,k_y).
-$$
+\kappa=(1+0.15t)\mathrm{diag}(k_x,k_y).
+```
 
-Outside $0.45<x<0.55$, $k_x=0.12$; inside,
-$k_x=0.03+0.09S((t-0.9)/0.6)$. The transverse conductivity is $k_y=0.006$
-for $0.25<y<0.75$ and $0.002$ elsewhere. The clamped quintic
-$S(z)=10z^3-15z^4+6z^5$ on $(0,1)$ is zero below and one above.
+Outside $`0.45\lt x\lt 0.55`$, $`k_x=0.12`$; inside,
+$`k_x=0.03+0.09S((t-0.9)/0.6)`$. The transverse conductivity is $`k_y=0.006`$
+for $`0.25\lt y\lt 0.75`$ and $`0.002`$ elsewhere. The clamped quintic
+$`S(z)=10z^3-15z^4+6z^5`$ on $`(0,1)`$ is zero below and one above.
 
 The plate starts with zero temperature and flux. Its left boundary is cold
-($\theta=0$), its horizontal boundaries are insulated ($j_y=0$), and the right
+($`\theta=0`$), its horizontal boundaries are insulated ($`j_y=0`$), and the right
 reservoir supplies
 
-$$
+```math
 g_A=4S(t/0.5)B(y),\qquad
 B(y)=\left[\max\left(1-((y-0.5)/0.25)^2,0\right)\right]^3,
 \qquad j_x=4(\theta-g_A/4)\quad\text{at }x=1.
-$$
+```
 
 Thus boundary heating drives the initially cold plate while the resistive
 connector opens smoothly. An independent numerical temperature/flux reference
@@ -89,50 +89,50 @@ The ceiling is checked before assembly and solve: adaptive may finish below
 
 ## `small.toml` — bounded paper run
 
-The operators $K,M,N$, state, forcing, initial data and reservoir condition are
+The operators $`K,M,N`$, state, forcing, initial data and reservoir condition are
 identical to `paper.toml`. Only the limits change: a 65,000-total-DoF target and
 a 100,000-DoF ceiling in both modes. This runs the same heated-channel experiment
 at a smaller resolution, with the same `results/` paths.
 
 ## `smooth.toml` — smooth moving Gaussian
 
-Choose $T=1$, $M=I_3$, $N=0$, $\alpha=1$, $U_0=0$ and the common $K$ above.
+Choose $`T=1`$, $`M=I_3`$, $`N=0`$, $`\alpha=1`$, $`U_0=0`$ and the common $`K`$ above.
 Use the potential
 
-$$
+```math
 \psi=t^2xy^2(1-y)^2\exp\!\left(-\frac{(x-1/4-13t/20)^2+(y-1/2)^2}{0.12^2}\right).
-$$
+```
 
-The exact state is $U=(\psi_t,\psi_x,\psi_y)$. With
-$f=(\psi_{tt}-\Delta\psi,0,0)$, the resulting forced wave system is
+The exact state is $`U=(\psi_t,\psi_x,\psi_y)`$. With
+$`f=(\psi_{tt}-\Delta\psi,0,0)`$, the resulting forced wave system is
 
-$$
-v_t-\operatorname{div}\sigma=\psi_{tt}-\Delta\psi,\qquad
+```math
+v_t-\nabla\cdot\sigma=\psi_{tt}-\Delta\psi,\qquad
 \sigma_t-\nabla v=0.
-$$
+```
 
-The homogeneous conditions remain $v|_{x=0}=0$ and $\sigma_y|_{y=0,1}=0$;
-at $x=1$, prescribe $\sigma_x+v=g_A=(\psi_x+\psi_t)|_{x=1}$.
+The homogeneous conditions remain $`v\rvert_{x=0}=0`$ and $`\sigma_y\rvert_{y=0,1}=0`$;
+at $`x=1`$, prescribe $`\sigma_x+v=g_A=(\psi_x+\psi_t)\rvert_{x=1}`$.
 The Gaussian moves to the right and provides a smooth manufactured solution.
 Outputs: `local_dev/smooth/`. Target/ceiling: 5,000/50,000 total DoFs.
 
 ## `polynomial.toml` — polynomial verification
 
-Choose $T=1$, $M=I_3$, $N=0$, $\alpha=1$, $U_0=0$ and the common $K$ above.
-Set $H(y)=1+y^2(1-y)^2$ and $\psi=t^2xH(y)$. Then
+Choose $`T=1`$, $`M=I_3`$, $`N=0`$, $`\alpha=1`$, $`U_0=0`$ and the common $`K`$ above.
+Set $`H(y)=1+y^2(1-y)^2`$ and $`\psi=t^2xH(y)`$. Then
 
-$$
+```math
 U=(2txH,\ t^2H,\ t^2xH'),\qquad
 f=\bigl(x(2H-t^2H''),0,0\bigr).
-$$
+```
 
 The resulting polynomial forced wave problem is
 
-$$
-v_t-\operatorname{div}\sigma=x(2H-t^2H''),\qquad
+```math
+v_t-\nabla\cdot\sigma=x(2H-t^2H''),\qquad
 \sigma_t-\nabla v=0.
-$$
+```
 
-The homogeneous boundaries are again $v|_{x=0}=0$ and $\sigma_y|_{y=0,1}=0$;
-the absorbing datum is $g_A=(t^2+2t)H(y)$ at $x=1$.
+The homogeneous boundaries are again $`v\rvert_{x=0}=0`$ and $`\sigma_y\rvert_{y=0,1}=0`$;
+the absorbing datum is $`g_A=(t^2+2t)H(y)`$ at $`x=1`$.
 Outputs: `local_dev/polynomial/`. Target/ceiling: 1,000/10,000 total DoFs.
