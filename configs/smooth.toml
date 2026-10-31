@@ -1,0 +1,8 @@
+# Forced Gaussian, T=1, M=I and N=0.
+problem = "smooth"
+maxh = 0.25
+target_dofs = 5000
+max_dofs = 50000
+threads = 8
+volume_order = 16
+absorbing_order = 12

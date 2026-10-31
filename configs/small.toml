@@ -1,0 +1,37 @@
+# Bounded paper run: identical data, mesh, solver and reference settings.
+problem = "heated_channel"
+maxh = 0.23
+theta = 0.25
+threads = 8
+max_levels = 100
+checkpoints = true
+volume_order = 12
+initial_order = 4
+absorbing_order = 16
+target_dofs = 65000
+max_dofs = 100000
+
+[reference]
+final_time = 2.0
+tau = 0.08
+a_initial = 1.0
+a_slope = 0.15
+alpha = 4.0
+x_interfaces = [0.45, 0.55]
+y_interfaces = [0.25, 0.75]
+kappa_y = [0.002, 0.006, 0.002]
+kappa_outside = 0.12
+connector_closed = 0.03
+opening_start = 0.9
+opening_duration = 0.6
+heating_duration = 0.5
+bath_center = 0.5
+bath_half_width = 0.25
+modes = 64
+degree = 6
+x_elements = [4, 1, 4]
+rtol = 2e-09
+atol = 2e-11
+time_step = 0.01
+projection_order = 256
+root_tolerance = 2e-13

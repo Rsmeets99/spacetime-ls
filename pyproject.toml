@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacetime-ls"
+version = "0.1.0"
+description = "Conforming P1 space-time least squares for evolution equations with mixed boundaries"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Robin Smeets"}]
+license = "MIT"
+dependencies = ["ngsolve==6.2.2608", "numpy>=2.0", "matplotlib>=3.9", "scipy>=1.14"]
+
+[project.scripts]
+spacetime-ls = "spacetime_ls.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

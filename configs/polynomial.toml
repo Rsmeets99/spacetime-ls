@@ -1,0 +1,8 @@
+# Small correctness check through the same numerical pipeline.
+problem = "polynomial"
+maxh = 0.5
+target_dofs = 1000
+max_dofs = 10000
+threads = 8
+volume_order = 10
+absorbing_order = 12

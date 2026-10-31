@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using these results."
+title: "spacetime-ls: Conforming P1 space-time least squares for evolution equations"
+type: software
+authors:
+  - family-names: Smeets
+    given-names: Robin
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Rsmeets99/spacetime-ls"
+references:
+  - type: unpublished
+    title: "Space-time least squares for evolution equations with mixed and absorbing boundary conditions"
+    authors:
+      - family-names: Smeets
+        given-names: Robin
+    year: 2026
+    notes: "Unpublished manuscript."
+
