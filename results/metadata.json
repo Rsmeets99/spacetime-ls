@@ -149,14 +149,14 @@
       },
       "source_sha256": {
         "__init__.py": "49badd09d3f206dea4cf9b10234155685f894b9dd83ff0b40abf6b15993cfe56",
-        "__main__.py": "5bbf52282aee25f189732dfafa9e9d18735dd30ad4edcb6186cb71ffdf35b254",
+        "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
         "adaptivity.py": "3e01781e0199c9b1acf203ea8ec105c0d7c15b12705e0806ac4565c1cd8568e6",
         "animation.py": "8f1d02d5a4c824d1b2bcf703c777866befdb65c145802ed2ab61d2e3b415d3c7",
         "check_installation.py": "76c80c5092d27f34d53ae2af6bf9f4cc96cb77bfbc87e6c68449d3b145430df2",
-        "cli.py": "9bb1b1b96b22629d4e5c1f895450f6c9f92c8329480aec0ef0881307ba71d508",
+        "cli.py": "e312a21e2704291b306f501fc189be1a64342c63a6ee1d04a844f674b008a1ff",
         "errors.py": "dcad7f38ece9d4c5802e366af93dade99117afa6caf779ea4849e746a223dbbf",
-        "figures.py": "0779a05c21cda0e75570c7fd344c7134e1e3cd36199ce46fea076afbaf487da1",
-        "heated_reference.py": "c5d4a9da8c6e36b2c2101827dd968049b016e27d11eb409159bb3c8316833269",
+        "figures.py": "21f54188ee447e9e0d61252d6e5bb2210d155f1305bcf2a1ecbcf3f20003f715",
+        "heated_reference.py": "341ac99846e57b8ee8addd74389c0d2f4f55d3be5ece06f46a3a37486b94e712",
         "io.py": "3095aa78377cefbba00dd797a32897de2123dbac3c4e1eba9cf6b28f072c4b01",
         "mesh.py": "6d64904086babd73d73ec28ce28103e690dc64933d59b09e9cc22ae1c3229325",
         "modal.py": "fcaa0950d215df51c9a831c1c41fcfd1b9519e8caf207de67a0925f2c6adfa26",
@@ -165,15 +165,15 @@
         "problems/heated_channel.py": "9d5962afd45e9231e3fe2e488a3fcaaab8bc1a900365303b2328b4f7e7fe466a",
         "problems/polynomial.py": "acd641d8d6baedccfb2bc48dc224a88f3a1f48ca14db44a9e494eb70a90f4dce",
         "problems/smooth.py": "028175adfedf9f79fc5620d0b7e3374d69483ad5c4681c53d4a08495cb3c72b4",
-        "reference_values.py": "ec37c11add3e9eba15078715cad2c1791c5e20da422895c047acb098f35ca052",
+        "reference_values.py": "8aa74626a749896b031dd4355c2c2c1aee83bf7e516e7dc34257f0df56683483",
         "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40"
       },
       "initial_mesh_sha256": "daa6c45d7bdb41c0449821aa9499af5f105f912adec3cb1c118ac4f9352ef80c",
       "runtime": {
-        "total_elapsed_seconds": 233.1103250120068,
+        "total_elapsed_seconds": 243.27745180300553,
         "sessions": [
           {
-            "elapsed_seconds": 233.1103250120068,
+            "elapsed_seconds": 243.27745180300553,
             "status": "target_reached",
             "computer": {
               "operating_system": "Linux",
@@ -212,7 +212,7 @@
         "integration_threads": 8,
         "reference": {
           "kind": "numerical conforming temperature and flux reference",
-          "cache_key": "451291ebbdc058e872e58feac111133332783c40359e8993cc7ece993837e358",
+          "cache_key": "0a1c18b51e1d686f52449bedad636a94746f96ea691dc5a01fc08ccdf2616e96",
           "parameters": {
             "final_time": 2.0,
             "tau": 0.08,
@@ -417,7 +417,7 @@
           "bound_description": "sqrt((exp(1)-1)*(T^2*eta_ref_volume^2+T/2*eta_ref_absorbing^2)); zero initial state, conservative traces and M_t-N-N* <= 0; numerically integrated bound, not interval-certified; excludes FE error quadrature",
           "state_tabulation": {
             "method": "Materialwise tensor cubic interpolation; all reference modes retained",
-            "cache_key": "6950a2c39c048926c3758b3fbcd4150a6f3841db61c531303f182d0e94f92729",
+            "cache_key": "2a2c168dcd77e808d342dae457f6369d24014e0895f56058e43a982062503eca",
             "maximum_spacing": 0.0125,
             "grid_shapes": [
               [
@@ -485,8 +485,8 @@
                 "weighted_L2_difference": 9.793791691566297e-06,
                 "maximum_component_difference": [
                   0.00010126654570122295,
-                  0.00031511617536857106,
-                  3.546375158269138e-05
+                  0.0003151161753685572,
+                  3.54637515826916e-05
                 ]
               }
             ],
@@ -572,14 +572,14 @@
       },
       "source_sha256": {
         "__init__.py": "49badd09d3f206dea4cf9b10234155685f894b9dd83ff0b40abf6b15993cfe56",
-        "__main__.py": "5bbf52282aee25f189732dfafa9e9d18735dd30ad4edcb6186cb71ffdf35b254",
+        "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
         "adaptivity.py": "3e01781e0199c9b1acf203ea8ec105c0d7c15b12705e0806ac4565c1cd8568e6",
         "animation.py": "8f1d02d5a4c824d1b2bcf703c777866befdb65c145802ed2ab61d2e3b415d3c7",
         "check_installation.py": "76c80c5092d27f34d53ae2af6bf9f4cc96cb77bfbc87e6c68449d3b145430df2",
-        "cli.py": "9bb1b1b96b22629d4e5c1f895450f6c9f92c8329480aec0ef0881307ba71d508",
+        "cli.py": "e312a21e2704291b306f501fc189be1a64342c63a6ee1d04a844f674b008a1ff",
         "errors.py": "dcad7f38ece9d4c5802e366af93dade99117afa6caf779ea4849e746a223dbbf",
-        "figures.py": "0779a05c21cda0e75570c7fd344c7134e1e3cd36199ce46fea076afbaf487da1",
-        "heated_reference.py": "c5d4a9da8c6e36b2c2101827dd968049b016e27d11eb409159bb3c8316833269",
+        "figures.py": "21f54188ee447e9e0d61252d6e5bb2210d155f1305bcf2a1ecbcf3f20003f715",
+        "heated_reference.py": "341ac99846e57b8ee8addd74389c0d2f4f55d3be5ece06f46a3a37486b94e712",
         "io.py": "3095aa78377cefbba00dd797a32897de2123dbac3c4e1eba9cf6b28f072c4b01",
         "mesh.py": "6d64904086babd73d73ec28ce28103e690dc64933d59b09e9cc22ae1c3229325",
         "modal.py": "fcaa0950d215df51c9a831c1c41fcfd1b9519e8caf207de67a0925f2c6adfa26",
@@ -588,15 +588,15 @@
         "problems/heated_channel.py": "9d5962afd45e9231e3fe2e488a3fcaaab8bc1a900365303b2328b4f7e7fe466a",
         "problems/polynomial.py": "acd641d8d6baedccfb2bc48dc224a88f3a1f48ca14db44a9e494eb70a90f4dce",
         "problems/smooth.py": "028175adfedf9f79fc5620d0b7e3374d69483ad5c4681c53d4a08495cb3c72b4",
-        "reference_values.py": "ec37c11add3e9eba15078715cad2c1791c5e20da422895c047acb098f35ca052",
+        "reference_values.py": "8aa74626a749896b031dd4355c2c2c1aee83bf7e516e7dc34257f0df56683483",
         "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40"
       },
       "initial_mesh_sha256": "daa6c45d7bdb41c0449821aa9499af5f105f912adec3cb1c118ac4f9352ef80c",
       "runtime": {
-        "total_elapsed_seconds": 964.9510275670036,
+        "total_elapsed_seconds": 1011.5178951639973,
         "sessions": [
           {
-            "elapsed_seconds": 964.9510275670036,
+            "elapsed_seconds": 1011.5178951639973,
             "status": "dof_limit",
             "computer": {
               "operating_system": "Linux",
@@ -635,7 +635,7 @@
         "integration_threads": 8,
         "reference": {
           "kind": "numerical conforming temperature and flux reference",
-          "cache_key": "451291ebbdc058e872e58feac111133332783c40359e8993cc7ece993837e358",
+          "cache_key": "0a1c18b51e1d686f52449bedad636a94746f96ea691dc5a01fc08ccdf2616e96",
           "parameters": {
             "final_time": 2.0,
             "tau": 0.08,
@@ -840,7 +840,7 @@
           "bound_description": "sqrt((exp(1)-1)*(T^2*eta_ref_volume^2+T/2*eta_ref_absorbing^2)); zero initial state, conservative traces and M_t-N-N* <= 0; numerically integrated bound, not interval-certified; excludes FE error quadrature",
           "state_tabulation": {
             "method": "Materialwise tensor cubic interpolation; all reference modes retained",
-            "cache_key": "6950a2c39c048926c3758b3fbcd4150a6f3841db61c531303f182d0e94f92729",
+            "cache_key": "2a2c168dcd77e808d342dae457f6369d24014e0895f56058e43a982062503eca",
             "maximum_spacing": 0.0125,
             "grid_shapes": [
               [
@@ -908,8 +908,8 @@
                 "weighted_L2_difference": 9.793791691566297e-06,
                 "maximum_component_difference": [
                   0.00010126654570122295,
-                  0.00031511617536857106,
-                  3.546375158269138e-05
+                  0.0003151161753685572,
+                  3.54637515826916e-05
                 ]
               }
             ],
@@ -927,18 +927,18 @@
     "resolution": 101,
     "scale": "Fixed linear scales across all frames; no clipping",
     "numerical_range": [
-      -0.0007309504442236668,
-      0.9269837131666366
+      -0.0007309504442248972,
+      0.9269837131666405
     ],
     "reference_range": [
       -1.644717137807936e-05,
       0.927346086274451
     ],
     "difference_range": [
-      -0.0011873387779318123,
-      0.0018025985449227587
+      -0.0011873387779344213,
+      0.0018025985449217422
     ],
-    "reference_cache_key": "451291ebbdc058e872e58feac111133332783c40359e8993cc7ece993837e358",
+    "reference_cache_key": "0a1c18b51e1d686f52449bedad636a94746f96ea691dc5a01fc08ccdf2616e96",
     "reference_parameters": {
       "final_time": 2.0,
       "tau": 0.08,
