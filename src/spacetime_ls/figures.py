@@ -13,6 +13,7 @@ import numpy as np
 
 from .io import COLUMNS, Config, public_runtime, validate_output, write_json
 from .errors import ERROR_COLUMNS, DEFINITIONS
+from .study_records import combine_histories
 
 STYLES={'uniform':('#0072b2','-','o'),'adaptive':('#d55e00','--','s')}
 CONVERGENCE_COLUMNS=('N_total','N_free','eta','eta_volume','eta_initial','eta_absorbing',*ERROR_COLUMNS)
@@ -69,6 +70,7 @@ def export(uniform=None,adaptive=None,output=Path('results'),*,gif=False):
             raise ValueError(f'Final {selected} solution has no checkpoint; rerun that study '
                              'with --overwrite --checkpoints to make a GIF')
     output.mkdir(parents=True,exist_ok=True)
+    combine_histories(paths, output/'history.csv')
     end=max(float(rows['N_free'][-1]) for _,_,rows in studies.values())
     start=min(float(rows['N_free'][0]) for _,_,rows in studies.values())
     positive=np.concatenate([rows['eta'][rows['eta']>0] for _,_,rows in studies.values()])
@@ -130,4 +132,4 @@ def export(uniform=None,adaptive=None,output=Path('results'),*,gif=False):
             gif_path.unlink()
             print('Removed an outdated comparison.gif; use --gif to regenerate it.',flush=True)
     write_json(output/'metadata.json',public)
-    print(f'Created {output}/convergence.csv, convergence.pdf, convergence.svg and metadata.json'+(' with comparison.gif' if gif else ''),flush=True)
+    print(f'Created {output}/history.csv, convergence.csv, convergence.pdf, convergence.svg and metadata.json'+(' with comparison.gif' if gif else ''),flush=True)

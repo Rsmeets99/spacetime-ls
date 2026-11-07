@@ -1,7 +1,7 @@
 # Paper setting and problem configurations
 
-The paper *Space-time least squares for evolution equations with mixed and
-absorbing boundary conditions*, by Robin Smeets, treats evolution problems with
+The paper *Space-time least squares for evolution equations with boundary data*,
+by Robin Smeets, treats evolution problems with
 time-dependent coefficients, spatial material interfaces and inhomogeneous
 boundary data. The experiments use $`\Omega=(0,1)^2`$, $`Q=(0,T)\times\Omega`$ and
 $`U=(v,\sigma_x,\sigma_y)`$ in the first-order formulation
@@ -71,9 +71,13 @@ B(y)=\left[\max\left(1-((y-0.5)/0.25)^2,0\right)\right]^3,
 Thus boundary heating drives the initially cold plate while the resistive
 connector opens smoothly. An independent numerical temperature/flux reference
 supplies the weighted state and graph-error diagnostics, with a recorded reference
-uncertainty, and the optional comparison GIF. State-error integration uses
-`error_order = 8` by default; this may be increased independently of the assembly
-and estimator quadrature. Definitions are in the [implementation notes](../src/spacetime_ls/README.md#graph-errors).
+uncertainty, and the optional comparison GIF. The recorded paper runs use volume,
+initial, absorbing and state-error quadrature orders **12, 4, 16 and 8**, respectively,
+and PCG tolerance **`1e-10`**. `error_order` may be increased independently of
+assembly and estimator quadrature. The [completed audit](../results/audit/audit.md)
+evaluates the final solutions at orders **16, 6, 24 and 12**, then repeats with
+PCG tolerance **`1e-12`** on the same assembled problem. Definitions and limitations
+are in the [implementation notes](../src/spacetime_ls/README.md#graph-errors).
 
 Outputs are in `results/`. Limits apply to **total DoFs**:
 

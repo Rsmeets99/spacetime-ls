@@ -23,10 +23,22 @@ Thumbs.db
 # Scratch runs, reference caches and private development notes
 /local_dev/
 
-# Publish figures and their data; keep raw study checkpoints local
+# Public paper figures, combined history and audit summaries
 /results/*
 !/results/convergence.csv
+!/results/history.csv
 !/results/convergence.pdf
 !/results/convergence.svg
 !/results/metadata.json
 !/results/comparison.gif
+# Keep completed audit evidence in version control.
+!/results/audit/
+
+# Raw studies and regenerated reproduction artifacts remain local
+/results/uniform/
+/results/adaptive/
+/results/reproduction/
+
+# Only in-progress worker checkpoints and atomic-write files are local.
+/results/audit/.audit-*
+/results/audit/*.tmp

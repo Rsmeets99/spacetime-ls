@@ -152,28 +152,32 @@
         "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
         "adaptivity.py": "3e01781e0199c9b1acf203ea8ec105c0d7c15b12705e0806ac4565c1cd8568e6",
         "animation.py": "8f1d02d5a4c824d1b2bcf703c777866befdb65c145802ed2ab61d2e3b415d3c7",
+        "audit.py": "972acfd5ad8fb48cef9fb6ea94366d24d729b9b951826641a7157e722d4c2824",
         "check_installation.py": "76c80c5092d27f34d53ae2af6bf9f4cc96cb77bfbc87e6c68449d3b145430df2",
         "cli.py": "e312a21e2704291b306f501fc189be1a64342c63a6ee1d04a844f674b008a1ff",
         "errors.py": "dcad7f38ece9d4c5802e366af93dade99117afa6caf779ea4849e746a223dbbf",
-        "figures.py": "21f54188ee447e9e0d61252d6e5bb2210d155f1305bcf2a1ecbcf3f20003f715",
+        "figures.py": "939a236ec5aa053109069c073a630e75774e275ce0d6f535e0b2cdb1fc6f2d70",
         "heated_reference.py": "341ac99846e57b8ee8addd74389c0d2f4f55d3be5ece06f46a3a37486b94e712",
         "io.py": "3095aa78377cefbba00dd797a32897de2123dbac3c4e1eba9cf6b28f072c4b01",
         "mesh.py": "6d64904086babd73d73ec28ce28103e690dc64933d59b09e9cc22ae1c3229325",
         "modal.py": "fcaa0950d215df51c9a831c1c41fcfd1b9519e8caf207de67a0925f2c6adfa26",
+        "postprocess.py": "6d917f9f3f5bd5804586917b27bd22fbe6a5a7ca5ce771d57d879b451a529821",
         "problem.py": "e9776daffb23a11c01c48007e967bb0dc064c54f5c3f690c16ad9ba51454f214",
         "problems/__init__.py": "e91b5fa91aff1a4bd21c05a2bdc1d76813ef7d6b55614110ec7d0f2066b85089",
         "problems/heated_channel.py": "9d5962afd45e9231e3fe2e488a3fcaaab8bc1a900365303b2328b4f7e7fe466a",
         "problems/polynomial.py": "acd641d8d6baedccfb2bc48dc224a88f3a1f48ca14db44a9e494eb70a90f4dce",
         "problems/smooth.py": "028175adfedf9f79fc5620d0b7e3374d69483ad5c4681c53d4a08495cb3c72b4",
         "reference_values.py": "8aa74626a749896b031dd4355c2c2c1aee83bf7e516e7dc34257f0df56683483",
-        "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40"
+        "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40",
+        "study_records.py": "7967d114a3ff01651e15c83dd7a40ece912a16a1fe8a7ce60e493f64a21ef19f",
+        "test_reproducibility.py": "5c2db2ed6d43abadd0109bb56006b5fa28615f6a4dea8d32073cd024009c1e06"
       },
       "initial_mesh_sha256": "daa6c45d7bdb41c0449821aa9499af5f105f912adec3cb1c118ac4f9352ef80c",
       "runtime": {
-        "total_elapsed_seconds": 243.27745180300553,
+        "total_elapsed_seconds": 269.2262678620027,
         "sessions": [
           {
-            "elapsed_seconds": 243.27745180300553,
+            "elapsed_seconds": 269.2262678620027,
             "status": "target_reached",
             "computer": {
               "operating_system": "Linux",
@@ -184,7 +188,7 @@
               "cpu_model": "13th Gen Intel(R) Core(TM) i7-1370P",
               "logical_cpu_count": 20,
               "cpu_affinity_count": 20,
-              "ram_bytes": 16605102080,
+              "ram_bytes": 16605122560,
               "python_implementation": "CPython",
               "python_version": "3.12.3",
               "ngsolve_threads": 8,
@@ -575,28 +579,32 @@
         "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
         "adaptivity.py": "3e01781e0199c9b1acf203ea8ec105c0d7c15b12705e0806ac4565c1cd8568e6",
         "animation.py": "8f1d02d5a4c824d1b2bcf703c777866befdb65c145802ed2ab61d2e3b415d3c7",
+        "audit.py": "972acfd5ad8fb48cef9fb6ea94366d24d729b9b951826641a7157e722d4c2824",
         "check_installation.py": "76c80c5092d27f34d53ae2af6bf9f4cc96cb77bfbc87e6c68449d3b145430df2",
         "cli.py": "e312a21e2704291b306f501fc189be1a64342c63a6ee1d04a844f674b008a1ff",
         "errors.py": "dcad7f38ece9d4c5802e366af93dade99117afa6caf779ea4849e746a223dbbf",
-        "figures.py": "21f54188ee447e9e0d61252d6e5bb2210d155f1305bcf2a1ecbcf3f20003f715",
+        "figures.py": "939a236ec5aa053109069c073a630e75774e275ce0d6f535e0b2cdb1fc6f2d70",
         "heated_reference.py": "341ac99846e57b8ee8addd74389c0d2f4f55d3be5ece06f46a3a37486b94e712",
         "io.py": "3095aa78377cefbba00dd797a32897de2123dbac3c4e1eba9cf6b28f072c4b01",
         "mesh.py": "6d64904086babd73d73ec28ce28103e690dc64933d59b09e9cc22ae1c3229325",
         "modal.py": "fcaa0950d215df51c9a831c1c41fcfd1b9519e8caf207de67a0925f2c6adfa26",
+        "postprocess.py": "6d917f9f3f5bd5804586917b27bd22fbe6a5a7ca5ce771d57d879b451a529821",
         "problem.py": "e9776daffb23a11c01c48007e967bb0dc064c54f5c3f690c16ad9ba51454f214",
         "problems/__init__.py": "e91b5fa91aff1a4bd21c05a2bdc1d76813ef7d6b55614110ec7d0f2066b85089",
         "problems/heated_channel.py": "9d5962afd45e9231e3fe2e488a3fcaaab8bc1a900365303b2328b4f7e7fe466a",
         "problems/polynomial.py": "acd641d8d6baedccfb2bc48dc224a88f3a1f48ca14db44a9e494eb70a90f4dce",
         "problems/smooth.py": "028175adfedf9f79fc5620d0b7e3374d69483ad5c4681c53d4a08495cb3c72b4",
         "reference_values.py": "8aa74626a749896b031dd4355c2c2c1aee83bf7e516e7dc34257f0df56683483",
-        "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40"
+        "solver.py": "90bc2620ad895f3d4d27e716108244c5810be7333ebca9938c1c6dafc647fc40",
+        "study_records.py": "7967d114a3ff01651e15c83dd7a40ece912a16a1fe8a7ce60e493f64a21ef19f",
+        "test_reproducibility.py": "5c2db2ed6d43abadd0109bb56006b5fa28615f6a4dea8d32073cd024009c1e06"
       },
       "initial_mesh_sha256": "daa6c45d7bdb41c0449821aa9499af5f105f912adec3cb1c118ac4f9352ef80c",
       "runtime": {
-        "total_elapsed_seconds": 1011.5178951639973,
+        "total_elapsed_seconds": 1081.3934431960006,
         "sessions": [
           {
-            "elapsed_seconds": 1011.5178951639973,
+            "elapsed_seconds": 1081.3934431960006,
             "status": "dof_limit",
             "computer": {
               "operating_system": "Linux",
@@ -607,7 +615,7 @@
               "cpu_model": "13th Gen Intel(R) Core(TM) i7-1370P",
               "logical_cpu_count": 20,
               "cpu_affinity_count": 20,
-              "ram_bytes": 16605102080,
+              "ram_bytes": 16605122560,
               "python_implementation": "CPython",
               "python_version": "3.12.3",
               "ngsolve_threads": 8,
@@ -927,16 +935,16 @@
     "resolution": 101,
     "scale": "Fixed linear scales across all frames; no clipping",
     "numerical_range": [
-      -0.0007309504442248972,
-      0.9269837131666405
+      -0.0007309504442246146,
+      0.9269837131666384
     ],
     "reference_range": [
       -1.644717137807936e-05,
       0.927346086274451
     ],
     "difference_range": [
-      -0.0011873387779344213,
-      0.0018025985449217422
+      -0.0011873387779420264,
+      0.001802598544922037
     ],
     "reference_cache_key": "0a1c18b51e1d686f52449bedad636a94746f96ea691dc5a01fc08ccdf2616e96",
     "reference_parameters": {
